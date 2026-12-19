@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/0070-climbing-stairs) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3536-maximum-product-of-two-digits](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -137,4 +138,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/0181-employees-earning-more-than-their-managers) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kamalgupta1518-netizen/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
